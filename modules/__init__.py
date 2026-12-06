@@ -1,1 +1,1 @@
-"""Extension modules for future analytical features."""
+"""Optional viewer UI modules."""
